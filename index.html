@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luis Fernández | C++ & Graphics Programming</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: #1a1a2e;
+            background: #f0f2f5;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #e0e0e0;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #16213e;
+            border-radius: 4px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header / Hero */
+        .hero {
+            background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            letter-spacing: -0.5px;
+        }
+
+        .hero .tagline {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .hero .location {
+            font-size: 1rem;
+            opacity: 0.75;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #e94560;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 0 8px;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .btn:hover {
+            background: #ff6b6b;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid white;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            color: #16213e;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #16213e;
+        }
+
+        /* Projects Grid */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-card h3 {
+            color: #0f3460;
+            margin-bottom: 10px;
+        }
+
+        .project-card .tech {
+            font-size: 0.8rem;
+            color: #e94560;
+            margin: 10px 0;
+            font-weight: 600;
+        }
+
+        .project-card p {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .project-link {
+            color: #0f3460;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .project-link:hover {
+            color: #e94560;
+        }
+
+        /* Skills */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill-tag {
+            background: white;
+            border: 2px solid #0f3460;
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        /* Contact */
+        .contact-info {
+            background: #1a1a2e;
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        .contact-info a {
+            color: #e94560;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .social-links {
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .social-links a:hover {
+            color: #e94560;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero .tagline {
+                font-size: 1rem;
+            }
+            .btn {
+                display: block;
+                margin: 10px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="container">
+            <h1>Luis Fernández</h1>
+            <div class="tagline">C++ Developer | Graphics Programming | Game Engines</div>
+            <div class="location">📍 Spain / Germany | 🇬🇧 C1 English | 🇪🇸 Native Spanish | 🇩🇪 Learning German</div>
+            <div>
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="https://github.com/lf-gameDev" target="_blank" class="btn btn-outline">GitHub</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- About Section -->
+        <section id="about">
+            <h2>📋 About Me</h2>
+            <p>I'm an ASIR (Network Systems Administration) student with a deep passion for <strong>C++ and graphics programming</strong>. I build 3D renderers, experiment with shaders, and create small game engines as personal projects.</p>
+            <p>My goal is to work in the video game industry or technical software development, combining my systems background with low-level programming skills. I'm actively looking for junior opportunities in <strong>Spain or Germany</strong>, with a focus on Hamburg.</p>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>🎮 Featured Projects (on progress)</h2>
+        </section>
+
+        <!-- Skills Section -->
+        <section>
+            <h2>🔧 Technologies & Tools</h2>
+            <div class="skills-list">
+                <span class="skill-tag">C++</span>
+                <span class="skill-tag">OpenGL</span>
+                <span class="skill-tag">SFML</span>
+                <span class="skill-tag">GLSL</span>
+                <span class="skill-tag">CMake</span>
+                <span class="skill-tag">Git/GitHub</span>
+                <span class="skill-tag">Linux</span>
+                <span class="skill-tag">Visual Studio</span>
+                <span class="skill-tag">Debugging</span>
+                <span class="skill-tag">Performance Optimization</span>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section>
+            <h2>🎓 Education</h2>
+            <p><strong>Higher National Diploma in Network Systems Administration (ASIR)</strong><br>
+            Expected completion: 2027<br>
+            Focus: Information Technology, Networking, Systems Administration</p>
+            <p>⚡ Self-taught in C++, graphics programming, and game engine architecture.</p>
+        </section>
+    </div>
+
+    <!-- Contact Footer -->
+    <div class="contact-info">
+        <div class="container">
+            <h2 style="color: white; margin-bottom: 20px;">📬 Get In Touch</h2>
+            <p>Email: <a href="mailto:luis.fernandez_dev@proton.me">luis.fernandez_dev@proton.me</a></p>
+            <div class="social-links">
+                <a href="https://github.com/lf-gameDev">GitHub</a>
+                <a href="https://www.linkedin.com/in/luis-fern%C3%A1ndez-p%C3%A9rez-b25791415/">LinkedIn</a>
+                <a href="#">Twitter/X</a>
+            </div>
+            <p style="margin-top: 30px; font-size: 0.8rem; opacity: 0.7;">© 2025 Luis Fernández | Built with HTML/CSS</p>
+        </div>
+    </div>
+</body>
+</html>
